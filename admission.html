@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission form- GGU</title>
+    <link rel="shortcut icon" href="image/favicon.ico" type="image/svg+xml">
+    <link rel="stylesheet" href="admission.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+	
+</head>
+<body>
+    <header class="header-box">
+        <input type="checkbox" name="" id="chki">
+        <div class="logo"><img src="images/logo.png"/></div>
+        <div class="search-box">
+        <a href="#" class="input-box">
+                <input type="text" name="search" id="srch"
+                onkeyup="search()" placeholder="search here">
+                <button type="submit"> ⌕ </button>
+            </a> 
+        </div>
+        <ul>
+            
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="admission.html">ADMISSION</a>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contect.html">CONTACT</a></li>
+            <li><a href="login.html">Log in</a></li>
+        </ul>
+        <div class="menu">
+            <label for="chki">
+                <p>ITEMS</p>
+            </label>
+        </div>
+       
+    </header>
+
+  <section class="header">
+    
+
+	<div class="wrapper">
+		<div class="r_form_wrap">
+			
+			<div class="title">
+				<p>Admission form</p>
+			</div>
+			
+			<!-- Admission from -->
+			<div class="r_form">
+				<form method="post" onsubmit="sendmail(); reset(); return false;">
+					<div class="input_wrap">
+						<label for="yourname">Your Name</label>
+						<div class="input_item">
+							<i class="fa fa-user" id="icon"></i>
+							<input type="text" name="your name" class="input" id="yourname" placeholder="Enter the name" required>
+						</div>
+					</div>
+					<div class="input_wrap">
+						<label for="emailaddress">Email Address</label>
+						<div class="input_item">
+							<i class="fa fa-envelope" id="icon"></i>
+							<input type="text" name="email address" class="input" id="emailaddress" placeholder="Enter the Email ID" required>
+						</div>
+					</div>
+
+					<div class="input_wrap">
+						<label for="phone">Phone</label>
+						<div class="input_item">
+							<i class="fa fa-phone-square" id="icon"></i>
+							<input type="number" name="phone" class="input" id="phone" placeholder="Enter the Mobile number" required>
+						</div>
+					</div>
+					<div class="input_wrap">
+						<label>Gender</label>
+						<div class="input_radio">
+							<div class="input_radio_item">
+								<input type="radio" id="male" name="gender" class="radio" value="male" checked>
+								<label for="male" class="radio_mark">
+									<ion-icon class="i" name="male-sharp"></ion-icon>
+								Male</label>
+							</div>
+							<div class="input_radio_item">
+								<input type="radio" id="female" name="gender" class="radio" value="female">
+								<label for="female" class="radio_mark">
+									<ion-icon class="i" name="female-sharp"></ion-icon>
+									Female</label>
+							</div>
+							<div class="input_radio_item">
+								<input type="radio" id="others" name="gender" class="radio" value="others">
+								<label for="others" class="radio_mark">
+									<ion-icon class="i" name="male-female-sharp"></ion-icon>
+									Others</label>
+							</div>
+						</div>
+					</div>
+	
+					<div class="input_wrap">
+						<label for="dob">Date Of Birth</label>
+						<div class="input_item">
+							<i class="fa fa-calendar" id="icon"></i>
+							<input type="date" name="dob" class="input" id="dob" required>
+						</div>
+					</div>
+
+					<div class="input_wrap">
+						<label for="course">Course</label>
+						<div class="input_item">
+							<i class="fa fa-caret-square-o-down" aria-hidden="true"id="icon" ></i>
+					<select id="course" name="cars" class="input" required>
+					<option value="select"> Select the Course</option>
+					<option value="bca"> BCA</option>
+					<option value="bscit">B.Com</option>
+					<option value="bscca&it">BA</option>
+					</select>
+					</div>
+					</div>
+
+
+					<div class="input_wrap">
+						<label for="file">12th Marksheet</label>
+						<div class="input_item">
+							<i class="fa fa-file" id="icon"></i>
+							<input type="file" name="file" class="input" id="file" required>
+						</div>
+					</div>
+
+					<div class="input_wrap">
+						<label for="password">Password</label>
+						<div class="input_item">
+							<i class="fa fa-key" id="icon"></i>
+							<input type="password" name="password" class="input" id="password" placeholder="Enter the password" >
+						</div>
+					</div>
+					<div class="input_wrap">
+						<label for="confirmpassword">Confirm Password</label>
+						<div class="input_item">
+							<i class="fa fa-check-circle" id="icon"></i>
+							<input type="password" name="confirm password" class="input" id="confirmpassword" placeholder="Enter the confirm password">
+						</div>
+					</div>
+
+					
+					<input type="submit" class="button" value="Register Now">
+					
+					<div ></div>
+					<input type="reset" class="clear_ad" value="Clear">
+					
+				</form>
+			</div>
+	
+		</div>
+	</div>
+	</section>
+	<div class="none_div">
+
+	</div>
+
+    <!-------footer senction------->
+
+<section id="footer">
+    <div class="foot">
+        <h2> About Us</h2>
+    
+        <div class="foot-content">
+        <div>
+        <a href="home.html" class="footer-item">HOME</a>
+        <a href="admission.html" class="footer-item">ADMISSION</a>
+        <a href="#" class="footer-item">FEES</a>
+    </div>
+    <div>
+        <a href="course.html" class="footer-item">COURSE</a>
+        <a href="blog.html" class="footer-item">BLOG</a>
+        <a href="contect.html" class="footer-item">CONTACT</a>
+     </div>
+     <div>
+        <a href="gallery.html" class="footer-item">VISIT TO KNOW MORE</a>
+         <a href="#" class="footer-item">APPLY NOW</a>
+     </div>
+     <div class="contect">
+        <a href="#" class="footer-item">Harish Anjana <br/>
+        City, Chhoti Sadri 312604</a>
+        <a href="contect.html" class="footer-item">Contant As</a>
+     </div>
+     <div>
+        <p>☎ 9460612262<br/>
+        ✉ HarishAnjanaclg@gmail.com</p>
+     </div>
+    </div>
+    
+         <p>The harish Anjana college at chhoti Sadri provide one of the earliest form of technical studies, 
+             which has been vital in setting up the standard of brilliance 
+            <br/> Made By ❤ kirti patidar </p>
+        </div>
+        
+      </section>
+      
+	</body>
+	<!-- Javascript for this Web page -->
+	<script src=" https://smtpjs.com/v3/smtp.js"></script>
+	<script>
+		function sendmail(){
+		Email.send({}).then(
+	message => alert("Thanks for filling out our form!")
+);
+		}
+	</script>
+	<script>
+	var navLinks= document.getElementById("navLinks");
+
+function showmenu(){
+    navLinks.style.right="0";
+}   
+function hidemenu(){
+    navLinks.style.right="-200px";
+}
+</script>
+</html>

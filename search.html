@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search_Bar</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="search.css">
+</head>
+<body>
+  <header class="header-box">
+    <input type="checkbox" name="" id="chki">
+    <div class="logo"><img src="images/logo.png"/></div>
+    <div class="search-box">
+        <a href="search.html" class="input-box">
+            <input type="text" name="search" id="srch"
+            onkeyup="search()" placeholder="search here">
+            <button type="submit"> ⌕ </button>
+        </a> 
+    </div>
+    <ul>
+        
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="admission.html">ADMISSION</a>
+        <li><a href="course.html">COURSE</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+        <li><a href="login.html">Log in</a></li>
+    </ul>
+    </header>
+    <section class="Google">
+    <div class="container mt-3 rounded">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="search.html">Search_Bar</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          
+              
+              
+            
+        </div>
+      </nav>
+    </div>
+    <label class="mx-2 pb-3  long">Google</label>
+    <div class="container mt-5 mx-25">
+        
+        <input class="form-control me-2" id="searchInput" type="search" placeholder="Search" aria-label="Search">
+        <button onclick="searchOnGoogle()" class="btn btn-primary mt-3">Search</button>
+        <button onclick="searchOnGoogle()" class="btn btn-success mt-3">I'm Feeling Lucky</button>
+
+    </div>
+</section>
+    <!-------footer senction------->
+
+<section id="footer">
+  <div class="foot">
+      <h2> About Us</h2>
+  
+      <div class="foot-content">
+      <div>
+      <a href="home.html" class="footer-item">HOME</a>
+      <a href="admission.html" class="footer-item">ADMISSION</a>
+      <a href="admission.html" class="footer-item">FEES</a>
+  </div>
+  <div>
+      <a href="course.html" class="footer-item">COURSE</a>
+      <a href="blog.html" class="footer-item">BLOG</a>
+      <a href="contact.html" class="footer-item">CONTACT</a>
+   </div>
+   <div>
+      <a href="gallery.html" class="footer-item">VISIT US TO KNOW MORE</a>
+       <a href="see_more.html" class="footer-item">SEE MORE</a>
+   </div>
+   <div class="contect">
+      <a href="#" class="footer-item">Harish Anjana <br/>
+      City, Chhoti Sadri 312604</a>
+      <a href="contact.html" class="footer-item">Contact Us</a>
+   </div>
+   <div>
+      <p>☎ 9460612262<br/>
+      ✉ HarishAnjanaclg@gmail.com</p>
+   </div>
+  </div>
+  
+       <p>The harish Anjana college at chhoti Sadri provide one of the earliest form of technical studies, 
+           which has been vital in setting up the standard of brilliance 
+          <br/> Made By ❤ kirti patidar </p>
+      </div>
+      
+    </section>
+  
+
+    <script src="search.js"></script>
+    
+    
+</body>
+</html>

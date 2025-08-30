@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Gallery Image</title>
+	<link rel="icon" href="img/icon.jpg" type="icon/x-icon">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+	<link rel="stylesheet" href="normalize.css">
+	<link rel="stylesheet" href="more.css">
+</head>
+<body>
+    <!---nevbar-->  
+       <header class="header-box">
+        <input type="checkbox" name="" id="chki">
+        <div class="logo"><img src="gallery/logo.png"/></div>
+        <div class="search-box">
+        <a href="#" class="input-box"><form action="">
+                <input type="text" name="search" id="srch" placeholder="search here">
+                <button type="submit"> ⌕ </button>
+            </form></a> 
+        </div>
+        <ul>
+        
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="admission.html">ADMISSION</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="login.html">Log in</a></li>
+        </ul>
+        <div class="menu">
+            <label for="chki">
+                <p>ITEMS</p>
+            </label>
+        </div>
+       
+    </header>
+    <div id="main">
+    <div class="container">
+        <div class="info">
+            <h1>Wellcome</h1>
+            <p>thank you for visit our college website in this page you see the campus photos of our college</p>
+        </div>
+    </div>
+    <div class="slider">
+        <button id="prev"><</button>
+        <div class="preview">
+            <img src="gallery/9.jpg" class="active thumbnail"/>
+            <img src="gallery/8.jpg" class="thumbnail"/>
+            <img src="gallery/2.jpg" class="thumbnail"/>
+            <img src="gallery/17.jpg" class="thumbnail"/>
+            <img src="gallery/16.jpg" class="thumbnail"/>
+        </div>
+        <button id="next">></button>
+    </div>
+</div>
+<!-----gallery------>
+<section class="gallery1">
+<div class="wrapp">
+
+    <h1 class="title">Gallery Image</h1>
+
+    <ul class="gallery">
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/1.jpg">
+            <img src="gallery/1.jpg" alt="1" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/2.jpg">
+            <img src="gallery/2.jpg" alt="2" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/3.jpg">
+            <img src="gallery/3.jpg" alt="3" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/4.jpg">
+            <img src="gallery/4.jpg" alt="4" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/5.jpg">
+            <img src="gallery/5.jpg" alt="5" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/6.jpg">
+            <img src="gallery/6.jpg" alt="6" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/7.jpg">
+            <img src="gallery/7.jpg" alt="6" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/8.jpg">
+            <img src="gallery/8.jpg" alt="6" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/9.jpg">
+            <img src="gallery/9.jpg" alt="6" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/10.jpg">
+            <img src="gallery/10.jpg" alt="6" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/11.jpg">
+            <img src="gallery/11.jpg" alt="6" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/12.jpg">
+            <img src="gallery/12.jpg" alt="6" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/13.jpg">
+            <img src="gallery/13.jpg" alt="6" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/14.jpg">
+            <img src="gallery/14.jpg" alt="6" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+        <li class="gallery__item" data-fancybox="gallery" data-src="gallery/15.jpg">
+            <img src="gallery/15.jpg" alt="6" class="gallery__img">
+            <span class="zoom">zoom</span>
+        </li>
+    </ul>
+
+</div>
+</section>
+<!-- /div .wrapp END -->
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.umd.js"></script>
+<script>
+    Fancybox.bind('[data-fancybox="gallery"]', {
+        dragToClose: false,
+
+        closeButton: "top",
+
+        Image: {
+            zoom: false,
+        },
+
+        on: {
+            initCarousel: (fancybox) => {
+                const slide = fancybox.Carousel.slides[fancybox.Carousel.page];
+
+                fancybox.$container.style.setProperty(
+                    "--bg-image",
+                    `url("${slide.$thumb.src}")`
+                );
+            },
+            "Carousel.change": (fancybox, carousel, to, from) => {
+                const slide = carousel.slides[to];
+
+                fancybox.$container.style.setProperty(
+                    "--bg-image",
+                    `url("${slide.$thumb.src}")`
+                );
+            },
+        },
+    });
+</script>
+
+<!-------footer senction------->
+
+<section id="footer">
+    <div class="foot">
+        <h2> About Us</h2>
+    
+        <div class="foot-content">
+        <div>
+        <a href="home.html" class="footer-item">HOME</a>
+        <a href="admission.html" class="footer-item">ADMISSION</a>
+        <a href="admission.html" class="footer-item">FEES</a>
+    </div>
+    <div>
+        <a href="course.html" class="footer-item">COURSE</a>
+        <a href="blog.html" class="footer-item">BLOG</a>
+        <a href="contact.html" class="footer-item">CONTACT</a>
+     </div>
+     <div>
+        <a href="gallery.html" class="footer-item">VISIT US TO KNOW MORE</a>
+         <a href="#" class="footer-item">SEE MORE</a>
+     </div>
+     <div class="contect">
+        <a href="#" class="footer-item">Harish Anjana <br/>
+        City, Chhoti Sadri 312604</a>
+        <a href="contact.html" class="footer-item">Contact Us</a>
+     </div>
+     <div>
+        <p>☎ 9460612262<br/>
+        ✉ HarishAnjanaclg@gmail.com</p>
+     </div>
+    </div>
+    
+         <p>The harish Anjana college at chhoti Sadri provide one of the earliest form of technical studies, 
+             which has been vital in setting up the standard of brilliance 
+            <br/> Made By ❤ kirti patidar </p>
+        </div>
+      </section>
+
+
+<script src="konw.js"></script>
+</body>
+</html>
